@@ -21,6 +21,10 @@ include = [
     "README.md",
     "LICENSE",
 ]
+
+[package.metadata.cargo-machete]
+ignored = ["serde_json"]
+
 [lib]
 name = "trackforge"
 crate-type = ["cdylib", "rlib"]
